@@ -149,9 +149,9 @@ guild-board/
 
 ### 1단계: 공유 자원
 
-- [ ] `css/variables.css` — 전역 CSS 변수(다크·골드 토큰), 리셋
-- [ ] `js/data.js` — 퀘스트/등급 데이터
-- [ ] `js/utils.js` — 공통 유틸리티 (담기, 상태 전환, 포맷 등)
+- [x] `css/variables.css` — 전역 CSS 변수(다크·골드 토큰), 리셋
+- [x] `js/data.js` — 퀘스트/등급 데이터
+- [x] `js/utils.js` — 공통 유틸리티 (담기, 상태 전환, 포맷 등)
 
 ### 2단계: 길드마스터 - 퀘스트 관리 시스템
 
